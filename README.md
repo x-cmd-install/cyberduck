@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,929 · **Forks**: 396 · **Open issues**: 12,643 · **Contributors**: 53
+- **Stars**: 4,931 · **Forks**: 397 · **Open issues**: 12,643 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 2891 · **Open PRs**: 23 · **Closed issues**: 12207 · **Open issues**: 436 · **Commits**: 46872
+- **Releases**: 1 · **Merged PRs**: 2891 · **Open PRs**: 25 · **Closed issues**: 12210 · **Open issues**: 433 · **Commits**: 46872
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 89 | 11 | 22 | 23 | 496 |
-| last60d | 2026-09-29 | 1 | 153 | 15 | 49 | 28 | 905 |
-| 90d | 2026-08-30 | 1 | 204 | 16 | 76 | 30 | 1187 |
-| last180d | 2026-06-01 | 1 | 298 | 17 | 156 | 45 | 1594 |
-| 360d | 2025-12-03 | 1 | 477 | 18 | 272 | 63 | 2491 |
-| last720d | 2024-12-08 | 1 | 894 | 18 | 569 | 124 | 4348 |
+| 30d | 2026-10-30 | 1 | 87 | 12 | 22 | 20 | 343 |
+| last60d | 2026-09-30 | 1 | 151 | 17 | 47 | 28 | 866 |
+| 90d | 2026-08-31 | 1 | 200 | 18 | 74 | 30 | 1068 |
+| last180d | 2026-06-02 | 1 | 293 | 19 | 156 | 45 | 1555 |
+| 360d | 2025-12-04 | 1 | 475 | 20 | 270 | 63 | 2479 |
+| last720d | 2024-12-09 | 1 | 889 | 20 | 569 | 120 | 4348 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for cyberduck lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:22:10Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:15:25Z._
