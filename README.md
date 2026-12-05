@@ -14,14 +14,14 @@ x install cyberduck
 
 ## Code insight
 
-Total: **513,500** lines of code across **5145** files in the top 5 languages.
+Total: **513,542** lines of code across **5146** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 396,101 | 135,209 | 83,001 | 4689 |
+| Java | 396,138 | 135,239 | 83,005 | 4690 |
 | CSharp | 49,078 | 8,721 | 5,917 | 345 |
 | Json | 48,094 | 0 | 0 | 21 |
-| Xml | 7,372 | 1,084 | 320 | 86 |
+| Xml | 7,367 | 1,084 | 320 | 86 |
 | Yaml | 2,298 | 0 | 14 | 4 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-9-6-0` (2026-11-05)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 4,943 · **Forks**: 399 · **Open issues**: 12,654 · **Contributors**: 54
+- **Stars**: 4,947 · **Forks**: 398 · **Open issues**: 12,658 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 2927 · **Open PRs**: 18 · **Closed issues**: 12245 · **Open issues**: 409 · **Commits**: 47028
+- **Releases**: 1 · **Merged PRs**: 2933 · **Open PRs**: 19 · **Closed issues**: 12247 · **Open issues**: 411 · **Commits**: 47056
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 112 | 5 | 35 | 15 | 481 |
-| last60d | 2026-10-05 | 1 | 182 | 11 | 59 | 24 | 1013 |
-| 90d | 2026-09-05 | 1 | 230 | 11 | 85 | 26 | 1221 |
-| last180d | 2026-06-07 | 1 | 324 | 12 | 170 | 40 | 1712 |
-| 360d | 2025-12-09 | 1 | 510 | 13 | 281 | 56 | 2636 |
-| last720d | 2024-12-14 | 1 | 908 | 13 | 580 | 110 | 4424 |
+| 30d | 2026-11-05 | 1 | 110 | 7 | 34 | 17 | 509 |
+| last60d | 2026-10-06 | 1 | 186 | 12 | 59 | 27 | 1041 |
+| 90d | 2026-09-06 | 1 | 235 | 12 | 85 | 29 | 1249 |
+| last180d | 2026-06-08 | 1 | 330 | 13 | 170 | 43 | 1740 |
+| 360d | 2025-12-10 | 1 | 515 | 14 | 281 | 59 | 2664 |
+| last720d | 2024-12-15 | 1 | 914 | 14 | 581 | 113 | 4448 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for cyberduck lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:36:59Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:05:12Z._
