@@ -2,18 +2,7 @@
   srcname: ch.cyberduck.Cyberduck
   binname: ch.cyberduck.Cyberduck
   visiblename: Cyberduck
-  version: 6.2.11.26765
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-- repo: npackd_stable
-  srcname: ch.cyberduck.Cyberduck
-  binname: ch.cyberduck.Cyberduck
-  visiblename: Cyberduck
-  version: 6.2.9.26659
+  version: "4.7"
   origversion: null
   status: legacy
   licenses:
@@ -89,21 +78,22 @@
     - nix@dimitarnestorov.com
   licenses:
     - GPL-3.0-or-later
-- repo: npackd_stable
-  srcname: ch.cyberduck.Cyberduck
-  binname: ch.cyberduck.Cyberduck
-  visiblename: Cyberduck
-  version: 6.2.10.26754
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
 - repo: nix_stable_26_05
   srcname: cyberduck
   visiblename: cyberduck
   version: 9.2.4.43667
+  origversion: null
+  status: outdated
+  summary: Libre file transfer client for Mac and Windows
+  maintainers:
+    - emily+nix@downunderctf.com
+    - nix@dimitarnestorov.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: cyberduck
+  visiblename: cyberduck
+  version: 9.5.4.45528
   origversion: null
   status: outdated
   summary: Libre file transfer client for Mac and Windows
@@ -173,17 +163,6 @@
   binname: ch.cyberduck.Cyberduck
   visiblename: Cyberduck
   version: 4.6.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-- repo: npackd_stable
-  srcname: ch.cyberduck.Cyberduck
-  binname: ch.cyberduck.Cyberduck
-  visiblename: Cyberduck
-  version: "4.7"
   origversion: null
   status: legacy
   licenses:
@@ -294,6 +273,39 @@
   binname: ch.cyberduck.Cyberduck
   visiblename: Cyberduck
   version: 6.2.6.26405
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+- repo: npackd_stable
+  srcname: ch.cyberduck.Cyberduck
+  binname: ch.cyberduck.Cyberduck
+  visiblename: Cyberduck
+  version: 6.2.9.26659
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+- repo: npackd_stable
+  srcname: ch.cyberduck.Cyberduck
+  binname: ch.cyberduck.Cyberduck
+  visiblename: Cyberduck
+  version: 6.2.10.26754
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+- repo: npackd_stable
+  srcname: ch.cyberduck.Cyberduck
+  binname: ch.cyberduck.Cyberduck
+  visiblename: Cyberduck
+  version: 6.2.11.26765
   origversion: null
   status: legacy
   licenses:
