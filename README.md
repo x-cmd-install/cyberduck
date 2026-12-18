@@ -14,11 +14,11 @@ x install cyberduck
 
 ## Code insight
 
-Total: **517,856** lines of code across **5160** files in the top 5 languages.
+Total: **518,153** lines of code across **5162** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 400,936 | 136,436 | 83,450 | 4701 |
+| Java | 401,211 | 136,495 | 83,480 | 4703 |
 | CSharp | 49,572 | 8,877 | 5,997 | 350 |
 | Json | 48,094 | 0 | 0 | 21 |
 | Xml | 7,314 | 1,063 | 313 | 84 |
@@ -42,47 +42,48 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `release-9-6-0` (2026-11-05)
-- **Last commit**: 2026-12-16
-- **Assets in release**: 14
+- **Latest**: `release-9-7-0` (2026-12-17)
+- **Last commit**: 2026-12-17
+- **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 4,960 · **Forks**: 400 · **Open issues**: 12,683 · **Contributors**: 55
+- **Stars**: 4,961 · **Forks**: 399 · **Open issues**: 12,685 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 2998 · **Open PRs**: 26 · **Closed issues**: 12321 · **Open issues**: 362 · **Commits**: 47272
+- **Releases**: 2 · **Merged PRs**: 3008 · **Open PRs**: 24 · **Closed issues**: 12327 · **Open issues**: 358 · **Commits**: 47302
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 134 | 16 | 47 | 13 | 505 |
-| last60d | 2026-10-18 | 1 | 229 | 21 | 72 | 23 | 1080 |
-| 90d | 2026-09-18 | 1 | 275 | 21 | 99 | 25 | 1340 |
-| last180d | 2026-06-20 | 1 | 388 | 22 | 186 | 39 | 1919 |
-| 360d | 2025-12-22 | 1 | 564 | 23 | 302 | 51 | 2830 |
-| last720d | 2024-12-27 | 1 | 963 | 23 | 592 | 98 | 4614 |
+| 30d | 2026-11-18 | 1 | 137 | 14 | 49 | 10 | 535 |
+| last60d | 2026-10-19 | 2 | 238 | 19 | 75 | 21 | 1110 |
+| 90d | 2026-09-19 | 2 | 284 | 19 | 103 | 23 | 1370 |
+| last180d | 2026-06-21 | 2 | 398 | 20 | 189 | 37 | 1949 |
+| 360d | 2025-12-23 | 2 | 574 | 21 | 306 | 49 | 2860 |
+| last720d | 2024-12-28 | 2 | 973 | 21 | 595 | 94 | 4642 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Cyberduck-9.6.0.46406.pkg](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/Cyberduck-9.6.0.46406.pkg) | 172.2 MiB | `other` |
-| [Cyberduck-9.6.0.46406.zip](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/Cyberduck-9.6.0.46406.zip) | 174.2 MiB | `other` |
-| [Cyberduck-Installer-9.6.0.46406.exe](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/Cyberduck-Installer-9.6.0.46406.exe) | 87.7 MiB | `other` |
-| [Cyberduck-Installer-9.6.0.46406.msi](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/Cyberduck-Installer-9.6.0.46406.msi) | 85.6 MiB | `other` |
-| [duck-9.6.0.46406-1.aarch64.rpm](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406-1.aarch64.rpm) | 107.1 MiB | `runtime/rpm/aarch64` |
-| [duck-9.6.0.46406-1.x86_64.rpm](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406-1.x86_64.rpm) | 108.1 MiB | `runtime/rpm/x86_64` |
-| [duck-9.6.0.46406-arm64.msi](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406-arm64.msi) | 82.9 MiB | `other` |
-| [duck-9.6.0.46406-x64.msi](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406-x64.msi) | 85.1 MiB | `other` |
-| [duck-9.6.0.46406.exe](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406.exe) | 168.6 MiB | `other` |
-| [duck-9.6.0.46406.pkg](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406.pkg) | 155.1 MiB | `other` |
-| [duck-9.6.0.46406.tar.gz](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-9.6.0.46406.tar.gz) | 155.0 MiB | `native/unknown` |
-| [duck-src-9.6.0.46406.tar.gz](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck-src-9.6.0.46406.tar.gz) | 30.7 MiB | `native/unknown` |
-| [duck_9.6.0.46406_amd64.deb](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck_9.6.0.46406_amd64.deb) | 105.8 MiB | `runtime/deb/amd64` |
-| [duck_9.6.0.46406_arm64.deb](https://github.com/iterate-ch/cyberduck/releases/download/release-9-6-0/duck_9.6.0.46406_arm64.deb) | 107.0 MiB | `runtime/deb/arm64` |
+| [Cyberduck-9.7.0.46636.pkg](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-9.7.0.46636.pkg) | 180.8 MiB | `other` |
+| [Cyberduck-9.7.0.46636.zip](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-9.7.0.46636.zip) | 182.1 MiB | `other` |
+| [Cyberduck-Installer-9.7.0.46636.exe](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-Installer-9.7.0.46636.exe) | 168.8 MiB | `other` |
+| [Cyberduck-Installer-9.7.0.46636.msi](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-Installer-9.7.0.46636.msi) | 168.2 MiB | `other` |
+| [Cyberduck_9.7.0.0_x64.appx](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck_9.7.0.0_x64.appx) | 110.1 MiB | `other` |
+| [duck-9.7.0.46636-1.aarch64.rpm](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-1.aarch64.rpm) | 106.9 MiB | `runtime/rpm/aarch64` |
+| [duck-9.7.0.46636-1.x86_64.rpm](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-1.x86_64.rpm) | 107.9 MiB | `runtime/rpm/x86_64` |
+| [duck-9.7.0.46636-arm64.msi](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-arm64.msi) | 82.9 MiB | `other` |
+| [duck-9.7.0.46636-x64.msi](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-x64.msi) | 85.4 MiB | `other` |
+| [duck-9.7.0.46636.exe](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636.exe) | 168.9 MiB | `other` |
+| [duck-9.7.0.46636.pkg](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636.pkg) | 164.8 MiB | `other` |
+| [duck-9.7.0.46636.tar.gz](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636.tar.gz) | 164.7 MiB | `native/unknown` |
+| [duck-src-9.7.0.46636.tar.gz](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-src-9.7.0.46636.tar.gz) | 28.8 MiB | `native/unknown` |
+| [duck_9.7.0.46636_amd64.deb](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck_9.7.0.46636_amd64.deb) | 107.8 MiB | `runtime/deb/amd64` |
+| [duck_9.7.0.46636_arm64.deb](https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck_9.7.0.46636_arm64.deb) | 106.9 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -93,4 +94,4 @@ Install metadata for cyberduck lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:23:37Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:24:15Z._
