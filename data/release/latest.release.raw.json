@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 189568248,
       "digest": "sha256:61cc06f4cefc3e6df01ae8fe15427f8392a7780a936c6c252a3e75360ead18ca",
-      "download_count": 6,
+      "download_count": 14,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:11Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-9.7.0.46636.pkg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 190906425,
       "digest": "sha256:d5b96898ebf50c742168805825f865c89b890bb3195dcec7e38c9e5538b3341d",
-      "download_count": 14,
+      "download_count": 32,
       "created_at": "2026-12-17T15:16:31Z",
       "updated_at": "2026-12-17T15:17:10Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-9.7.0.46636.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 176979640,
       "digest": "sha256:0d9dc9e9f45111f616f500d168adda9e1bfffe7db42d1a4b055bfe770acd4781",
-      "download_count": 13,
+      "download_count": 29,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:06Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-Installer-9.7.0.46636.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 176320512,
       "digest": "sha256:4f1fb675fec20594c7c5ac91069456d77f4ed918ca2597c0aa035bff7a106ba7",
-      "download_count": 4,
+      "download_count": 14,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:32Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck-Installer-9.7.0.46636.msi"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 115453700,
       "digest": "sha256:554fe994bbde7ca7c09e849ab53ba1228199bf5619e3eb4b040f009dc161181d",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:29Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/Cyberduck_9.7.0.0_x64.appx"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 112138794,
       "digest": "sha256:a3ff7306064c9b0c8fad1330017622c38e558b48fefb6dfee5a0b104e9a8d682",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-17T15:16:31Z",
       "updated_at": "2026-12-17T15:17:01Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-1.aarch64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 113121094,
       "digest": "sha256:1e6b8725ce0a009265e161f25f67db872dab5627eafb5dcb2e8b4bd3c71506d5",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:09Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-1.x86_64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 86953984,
       "digest": "sha256:d17e0eec46f5ed80ad8c9d56c0d57f621c10affffc10e0250f11f47207fc128f",
-      "download_count": 27,
+      "download_count": 44,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:16:54Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-arm64.msi"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 89530368,
       "digest": "sha256:7a279cf7fe03b3458a2f761ada7e89e69593bc8ba1bf2d83622ea14f4ab4ad74",
-      "download_count": 48,
+      "download_count": 155,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:16:51Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636-x64.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 177105736,
       "digest": "sha256:f798fa65fedd8389a0c0df0d0d47a2a0eb0a54a74509e339bb5593f9243cb79a",
-      "download_count": 5,
+      "download_count": 16,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:07Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 172829896,
       "digest": "sha256:a819473afb97f4cf5e9d0aef91b2c252f1f7ae9eafb3edec50ea4a2b27d2a7c5",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:15Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636.pkg"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 172697471,
       "digest": "sha256:e9d66738dfaa1f7d11f5905fed3e5cde5b62ddd1a0bb0573647007a7f3f40b44",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:09Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-9.7.0.46636.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 30199846,
       "digest": "sha256:3b3a6f268f961de12368fba15212b14b8c8d33e786823be0f85c63f02d35cd95",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:16:42Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck-src-9.7.0.46636.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 113033628,
       "digest": "sha256:e1d7e4510bc5329410f1def22f3cdbc99b603b140709ccd2f6f4c4d8401f21a7",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:04Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck_9.7.0.46636_amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 112046564,
       "digest": "sha256:023d2d7761355e059befd6591b7d7c9afb3b551672b3367fd9b7c089cc086bb9",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-17T15:16:30Z",
       "updated_at": "2026-12-17T15:17:02Z",
       "browser_download_url": "https://github.com/iterate-ch/cyberduck/releases/download/release-9-7-0/duck_9.7.0.46636_arm64.deb"
