@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-9-7-0` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 4,963 · **Forks**: 399 · **Open issues**: 12,685 · **Contributors**: 55
+- **Stars**: 4,966 · **Forks**: 399 · **Open issues**: 12,685 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 3009 · **Open PRs**: 27 · **Closed issues**: 12328 · **Open issues**: 357 · **Commits**: 47305
+- **Releases**: 2 · **Merged PRs**: 3010 · **Open PRs**: 26 · **Closed issues**: 12328 · **Open issues**: 357 · **Commits**: 47307
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 135 | 17 | 48 | 9 | 538 |
-| last60d | 2026-10-20 | 2 | 238 | 21 | 75 | 18 | 1113 |
-| 90d | 2026-09-20 | 2 | 285 | 22 | 103 | 22 | 1373 |
-| last180d | 2026-06-22 | 2 | 397 | 23 | 189 | 34 | 1952 |
-| 360d | 2025-12-24 | 2 | 575 | 24 | 307 | 48 | 2863 |
-| last720d | 2024-12-29 | 2 | 973 | 24 | 596 | 93 | 4645 |
+| 30d | 2026-11-20 | 1 | 133 | 16 | 47 | 8 | 414 |
+| last60d | 2026-10-21 | 2 | 235 | 19 | 74 | 18 | 977 |
+| 90d | 2026-09-21 | 2 | 282 | 21 | 102 | 22 | 1351 |
+| last180d | 2026-06-23 | 2 | 396 | 22 | 185 | 34 | 1893 |
+| 360d | 2025-12-25 | 2 | 575 | 23 | 307 | 48 | 2861 |
+| last720d | 2024-12-30 | 2 | 974 | 23 | 595 | 93 | 4641 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for cyberduck lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:16:55Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:53:08Z._
