@@ -14,11 +14,11 @@ x install cyberduck
 
 ## Code insight
 
-Total: **518,197** lines of code across **5163** files in the top 5 languages.
+Total: **518,238** lines of code across **5164** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 401,238 | 136,509 | 83,481 | 4703 |
+| Java | 401,279 | 136,552 | 83,495 | 4704 |
 | CSharp | 49,572 | 8,877 | 5,997 | 350 |
 | Json | 48,111 | 0 | 0 | 22 |
 | Xml | 7,314 | 1,063 | 313 | 84 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,968 · **Forks**: 399 · **Open issues**: 12,686 · **Contributors**: 55
+- **Stars**: 4,969 · **Forks**: 400 · **Open issues**: 12,688 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 3011 · **Open PRs**: 26 · **Closed issues**: 12329 · **Open issues**: 357 · **Commits**: 47310
+- **Releases**: 2 · **Merged PRs**: 3013 · **Open PRs**: 30 · **Closed issues**: 12330 · **Open issues**: 358 · **Commits**: 47314
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 134 | 16 | 48 | 8 | 417 |
-| last60d | 2026-10-22 | 2 | 233 | 19 | 74 | 17 | 980 |
-| 90d | 2026-09-22 | 2 | 278 | 21 | 101 | 22 | 1354 |
-| last180d | 2026-06-24 | 2 | 394 | 22 | 183 | 33 | 1896 |
-| 360d | 2025-12-26 | 2 | 576 | 23 | 308 | 48 | 2864 |
-| last720d | 2024-12-31 | 2 | 975 | 23 | 596 | 93 | 4644 |
+| 30d | 2026-11-22 | 1 | 135 | 20 | 48 | 9 | 421 |
+| last60d | 2026-10-23 | 2 | 235 | 23 | 74 | 18 | 984 |
+| 90d | 2026-09-23 | 2 | 280 | 25 | 101 | 23 | 1358 |
+| last180d | 2026-06-25 | 2 | 395 | 26 | 180 | 33 | 1900 |
+| 360d | 2025-12-27 | 2 | 578 | 27 | 309 | 48 | 2868 |
+| last720d | 2025-01-01 | 2 | 977 | 27 | 597 | 94 | 4648 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for cyberduck lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:19:48Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:28Z._
