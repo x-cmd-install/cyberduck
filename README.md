@@ -26,12 +26,12 @@ Total: **523,618** lines of code across **5230** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,975 · **Forks**: 400 · **Open issues**: 12,693 · **Contributors**: 56
+- **Stars**: 4,979 · **Forks**: 400 · **Open issues**: 12,696 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 3038 · **Open PRs**: 24 · **Closed issues**: 12344 · **Open issues**: 349 · **Commits**: 47396
+- **Releases**: 2 · **Merged PRs**: 3038 · **Open PRs**: 28 · **Closed issues**: 12345 · **Open issues**: 351 · **Commits**: 47396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 131 | 14 | 41 | 7 | 350 |
-| last60d | 2026-10-30 | 2 | 232 | 15 | 78 | 12 | 890 |
-| 90d | 2026-09-30 | 2 | 297 | 19 | 104 | 19 | 1398 |
-| last180d | 2026-07-02 | 2 | 409 | 19 | 176 | 29 | 1955 |
-| 360d | 2026-01-03 | 2 | 603 | 21 | 314 | 45 | 2932 |
-| last720d | 2025-01-08 | 2 | 991 | 21 | 594 | 91 | 4700 |
+| 30d | 2026-12-01 | 1 | 121 | 18 | 37 | 9 | 350 |
+| last60d | 2026-11-01 | 2 | 230 | 19 | 78 | 14 | 890 |
+| 90d | 2026-10-02 | 2 | 294 | 23 | 102 | 21 | 1398 |
+| last180d | 2026-07-04 | 2 | 407 | 23 | 175 | 31 | 1955 |
+| 360d | 2026-01-05 | 2 | 602 | 25 | 313 | 47 | 2932 |
+| last720d | 2025-01-10 | 2 | 988 | 25 | 591 | 92 | 4688 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for cyberduck lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:21:07Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:23:30Z._
